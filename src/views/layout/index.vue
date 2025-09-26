@@ -51,7 +51,7 @@ import { AppMain, NavigationBar, Sidebar } from './components';
 }
 
 .sidebar-container {
-  position: fixed;
+  position: absolute;
   top: 0;
   bottom: 0;
   left: 0;
@@ -64,11 +64,11 @@ import { AppMain, NavigationBar, Sidebar } from './components';
 }
 
 .fixed-header {
-  position: fixed;
+  position: absolute;
   top: 0;
   right: 0;
   z-index: 9;
-  width: calc(100% - var(--smart-desk-sidebar-width));
+  width: 100%;
   transition: width @transition-time;
 }
 
@@ -81,9 +81,9 @@ import { AppMain, NavigationBar, Sidebar } from './components';
     width: var(--smart-desk-sidebar-hide-width) !important;
   }
 
-  .fixed-header {
-    width: calc(100% - var(--smart-desk-sidebar-hide-width));
-  }
+  // .fixed-header {
+  //   width: calc(100% - var(--smart-desk-sidebar-hide-width));
+  // }
 }
 
 .withoutAnimation {

@@ -36,10 +36,10 @@ const routes = [
 // });
 // routes.push(aboutRouter);
 const router = createRouter({
-  history: createWebHashHistory(),
+  history: createWebHashHistory(window.__MICRO_APP_BASE_ROUTE__ || '/'),
   routes
 });
-
+console.log('window.__MICRO_APP_BASE_ROUTE__', window.__MICRO_APP_BASE_ROUTE__);
 const noStatusPage = ['/login'];
 router.beforeEach(async (_to, _from, next) => {
   NProgress.start();
